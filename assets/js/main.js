@@ -157,6 +157,7 @@ document.addEventListener("click", (e) => {
 
 const modal = document.getElementById("project-modal");
 
+// Handle project card clicks
 document.addEventListener("click", (e) => {
   const card = e.target.closest(".project-card");
   if (!card) return;
